@@ -1,0 +1,7 @@
+build/
+__pycache__/
+input/
+log/
+output/
+oracle2ob.spec
+.idea/
